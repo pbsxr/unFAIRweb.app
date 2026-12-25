@@ -1,0 +1,16 @@
+/.venv*/
+/upstream/
+/sdk/
+/build/
+/out/
+/download_cache/
+*.dmg
+*.pkg
+*.app/
+*.log
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+/profiles/
